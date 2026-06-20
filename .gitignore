@@ -1,0 +1,10 @@
+# build artifacts
+test_runner
+test_san
+*.o
+*.out
+a.out
+
+# editor / OS
+*.swp
+.DS_Store
